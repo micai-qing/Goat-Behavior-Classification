@@ -218,3 +218,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+/data/
+/folds/
+/output/
+/outputs/
+*.npy
+*.npz
+*.pt
+*.pth
